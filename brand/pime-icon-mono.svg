@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="pimeIconMonoTitle">
+  <title id="pimeIconMonoTitle">Pime</title>
+  <rect width="512" height="512" rx="112" fill="#000"/>
+  <rect x="12" y="12" width="488" height="488" rx="102" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="6"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M168 424V90h70a104 104 0 0 1 0 208h-70" stroke-width="48"/>
+    <path d="M210 202l28 34 54-70" stroke-width="32"/>
+  </g>
+</svg>
