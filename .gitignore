@@ -1,0 +1,30 @@
+# Pime · 每日计划
+# 全屏时钟 + 每日计划应用
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+Thumbs.db
+ehthumbs.db
+
+# Windows
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (如果将来添加 npm)
+node_modules/
+package-lock.json
+
+# 临时文件
+*.tmp
+*.temp
